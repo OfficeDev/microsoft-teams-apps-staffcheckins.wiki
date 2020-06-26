@@ -1,13 +1,11 @@
 ## Staff Check-ins App Template
 
-If travel, transit or remote work is part of your business, you’ve likely considered tracking employee location as they move from client site to client site. Whether you run a construction business, landscaping, cleaning company, a delivery service, or any other business with field staff, you need to know where your people are so you can properly track progress and get work done.
-However, it’s not always easy. If you’re trying to keep track of everyone with sub-par methods/apps, it can be a real nightmare.
-
-Staff Check-ins is a Power Apps solution that enables managers or supervisors to get task updates or check-ins from employees as configured in the app. The employee check-in includes real-time location, photos and textual notes, if any.
+First-line staff in organizations typically need to communicate and check-in with their teams periodically with time-critical updates. Whether you run a construction business, landscaping, cleaning company, a delivery service, or any other business with field personnel, you need to provide your staff with an easy way to check-in with their latest status on their work. The Staff Check-ins is a Power App that provides a simple workflow where staff can check-in with a photo, location, and other details directly from Microsoft Teams
+With the app, managers or supervisors can get task updates or check-ins from employees on a schedule or an ad-hoc basis. The staff check-in can include real-time location, photos, and notes.
 
 Key Features
- -  Managers/Supervisors can setup a one- time or recurring occurrence of a check-in request
- -  Access all the information about team in one place and track progress - validate locations and photos to ensure that your employees are pushing accurate data
+ -  Managers/Supervisors can set up a one- time or recurring occurrence of a check-in request
+ -  Access all the information about the team in one place and track progress - validate locations and photos to ensure that your employees are pushing accurate data
  -  Automate operations workflow by triggering reminder notifications for end-users on Microsoft Teams
 
 Here are some of the workflows in action:
