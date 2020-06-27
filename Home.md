@@ -11,16 +11,19 @@ Key Features
 Here are some of the workflows in action:
 
 1) A manager creates a check-in request by specifying the check-in frequency and the team name through the app
-{Placeholder for Screenshot}  
+
 
 2) All the team members are notified of the check-in request through a notification delivered via Power Automate in the team's General channel
-{Placeholder for Screenshot}
+
+[[/Images/Enduser_notification.png|Enduser notification]]
 
 3) End users can quickly navigate to the app to provide the check-in details
-{Placeholder for Screenshot}
+
+[[/Images/Enduser_Check-in.png|Enduser Check-in]]
 
 4) Managers can view summarized check-in status of team members and view details if required
-{Placeholder for Screenshot} 
+
+[[/Images/Admin_ReportsScreen.png|Summarized Admin reports screen]]
 
 
  - [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Solution-Overview)
