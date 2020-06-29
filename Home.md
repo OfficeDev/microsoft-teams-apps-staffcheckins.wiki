@@ -3,7 +3,7 @@
 First-line staff in organizations typically need to communicate and check-in with their teams periodically with time-critical updates. Whether you run a construction business, landscaping, cleaning company, a delivery service, or any other business with field personnel, you need to provide your staff with an easy way to check-in with their latest status on their work. The Staff Check-ins is a Power App that provides a simple workflow where staff can check-in with a photo, location, and other details directly from Microsoft Teams
 With the app, managers or supervisors can get task updates or check-ins from employees on a schedule or an ad-hoc basis. The staff check-in can include real-time location, photos, and notes.
 
-Key Features
+## Key features
  -  Managers/Supervisors can set up a one- time or recurring occurrence of a check-in request
  -  Access all the information about the team in one place and track progress - validate locations and photos to ensure that your employees are pushing accurate data
  -  Automate operations workflow by triggering reminder notifications for end-users on Microsoft Teams
