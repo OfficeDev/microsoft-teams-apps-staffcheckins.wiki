@@ -12,6 +12,8 @@ Here are some of the workflows in action:
 
 1) A manager creates a check-in request by specifying the check-in frequency and the team name through the app
 
+[[/Images/Admin_CreateCheckin.png|Enduser notification]]
+
 
 2) All the team members are notified of the check-in request through a notification delivered via Power Automate in the team's General channel
 
