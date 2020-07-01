@@ -1,8 +1,6 @@
 
 ## Deployment Guide
 
-**Prerequisites**
-
 -Office 365
 
 -Sign up for Power Apps
