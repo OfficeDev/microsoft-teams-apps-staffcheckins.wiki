@@ -1,0 +1,209 @@
+
+## Deployment Guide
+
+**Prerequisites**
+
+-Office 365
+
+-Sign up for Power Apps
+
+-Sign up Power Automate
+
+-A valid SharePoint Online license and permission to create lists and store data
+
+-A copy of Staff Check-ins app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/tree/master/Deployment/Power%20App) 
+
+-Bing Maps API key
+
+# Step 1: Create a SharePoint site 
+
+Please ignore this step if you already have a SharePoint site intended to use for the Staff Check-ins application.
+
+* Login to SharePoint (i.e https://tenant-name.sharepoint.com/ ) and click on Create site.
+
+* Select teams site and provide appropriate site name and select privacy settings as Private and click next.
+
+* Add owners for the site and click Finish.
+
+* Keep the SharePoint site address handy as it will be needed multiple times in further steps.
+
+ _Note: You can share SharePoint site to all intended users of Staff Check-ins application once the application is set up completely_
+
+# Step 2: Create SharePoint lists
+
+* Import the [package](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/tree/master/Deployment/Power%20App) zip file.
+
+* [Click here](https://us.flow.microsoft.com/en-us/) to Signup/Login into Power Automate.
+
+* Click on Import at the top rail of the page and select CreateSharePointListsStaff Check-ins zip package.
+
+* For SharePoint Connection resource type under related resources click on "Select during import" and select connection which appears on the right rail.
+
+* IF there are no connections in the right rail click on Create new, it will redirect to a new page where you can add a new connection by searching for SharePoint and logging in.
+
+* Click on Refresh list, select name, and save.
+
+* Run the flow, click continue and SharePoint permissions and enter SharePoint site URL created in Step 1 under TeamSharePointUrl box and run flow.
+
+* You can verify SharePoint lists by clicking on Site contents present on the left rail of site.
+
+# Step 3: Import and setup flows
+
+1. Import Staff Check-ins Schedules Adaptive Card flow. 
+
+2. Under related resources select Microsoft Teams connection and SharePoint connection by clicking on the wrench icon.
+
+3. If Microsoft teams connection is not visible in the right rail, click on create new and add teams connection same as SharePoint connection mentioned in step 2.
+
+4. Once imported, click edit and under  Recurrence step & Convert time zone steps, select Destination time zone according to your local timezone.
+
+   _Note: Power App automatically displays local time but Power Automate converts  everything into UTC so we have to set it manually to show visitor arrival time in local timezone in adaptive card_
+
+5. In step "Get items", enter SharePoint site address and select 'Check-inSchedule' List and save.
+
+[[/Images/ScheduledCheckInFlow.png|ScheduledCheckInFlow]]
+
+7. Import Staff Check-ins Adhoc Schedules Adaptive Card flow.
+
+8. Select SharePoint and Microsoft teams connections by clicking on the wrench icon.
+
+9. Once imported, click edit and enter SharePoint site created in step1 and select 'Check-inSchedule' in List name of step "When an item is created" and 
+
+10. Select your local time as destinaton timezone in Convert time zone step and save.
+
+[[/Images/AdhocCheckInrequestFlow.png|Adhoc Check-in request flow]]
+
+# Step 4: Import Power Apps packages
+
+Staff Check-ins has two Power App packages for two Persona's Managers/Admin and Staff.
+
+ **Managers/Admin application**
+
+1. Click here https://powerapps.microsoft.com/en-us/ Login/Signup into Power Apps.
+
+2. Click on Apps on the left rail and click on the "Import canvas app" visible at top of the page.
+
+3. Select 'Staff Check-ins Admins' zip package and under related resources select SharePoint and OneDrive connection by clicking on the wrench icon, same as step 2.
+
+4. Click Import and the app will be ready to open.
+
+5. Edit the Power App, under Data sources, remove the existing demo SharePoint lists Check-inSchedule List and UserCheck-ins List by clicking on "...".
+
+6. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site address and click on connect, select Check-inSchedule List, and UserCheck-ins List.
+
+7. Click on Flows on the left rail and edit 'GetMyCheckInSchedules'.
+
+8. Under "Get items" step paste or select the SharePoint site address from dropdown, select 'Check-inSchedule' List in List Name and save.
+
+
+[[/Images/GetMyCheckinSchedulesflow.png|Get MyCheckinSchedules flow]]
+
+
+9. Click on Flows on the left rail and edit 'StaffCheckinReports'.
+
+10. Under "Get items" step paste or select the SharePoint site address from dropdown, select 'UserCheck-ins' List in List Name and save.
+
+
+[[/Images/StaffcheckInsReportFlow.png|StaffcheckInsReportFlow]]
+
+11. Click on Flows on the left rail and edit 'StaffCheckinTeamsReports'.
+
+12. Under "Get items" step paste or select the SharePoint site address from dropdown, select 'UserCheck-ins' List in List Name and select your local time zone under destination time zone in Convert time zone step.
+
+[[/Images/StaffcheckInTeamsReportFlow.png|StaffcheckInTeamsReportFlow]]
+
+13. Click on Flows on the left rail and edit 'CheckinUsersReportExport'.
+
+14. Under "Get items" step paste or select the SharePoint site address from dropdown, select 'UserCheck-ins' List in List Name and save.
+
+[[/Images/ExportFlow.png|ExportFlow]]
+
+15. Click "Import canvas app", select the 'Staff Check-ins'  zip package and select SharePoint and Microsoft Teams connection and import.
+
+15. Edit the Power App, under Data sources, remove the existing  SharePoint lists by clicking on "...".
+
+16. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site address and click on connect, select 'Check-inSchedule' List and 'UserCheck-ins' List.
+
+**Staff application**
+
+17. Visit https://www.bingmapsportal.com/ website, signup and under My accounts click on My Keys.
+
+18. Create a new key by entering Application name,  Key Type as basic and Application type as Mobile and click create (application URL is optional).
+
+19. Under the respective application name, click on Show Key and copy the key as it will be used in the further steps.
+
+20. Import Staff Check-ins Power App package and under related resources select connections by clicking on wrench icon same as step 2.
+
+21. Upon searching for Bing Maps connection and click to add, a pop up will appear asking for an API key, provide the earlier saved API key.
+
+22. Under Data Sources remove and update DataSources same as mentioned in points 5 and 6 above.
+
+23. After publishing the 'Staff Check-ins' app, click on  "..."  > "Details"  and copy the weblink of the app.
+
+[[/Images/UserAppLink.png|UserAppLink]]
+
+24. Navigate to  both the flows which you have imported before ( "Staff Check-ins Schedules Adaptive Card" & "Staff Check-ins Adhoc Schedules Adaptive Card") and  in step"Post your own adaptive card as the flow bot in a channel" of both the flow paste the copied web link as shown below;
+ 
+[[/Images/UserAppLinkInAdaptiveCard.png|UserAppLinkInAdaptiveCard]]
+
+  _Note: Save and publish both the Power Apps once Data sources are added._
+
+# Step 5: Share Power Apps and SharePoint site
+
+
+1. Admin needs to share the app with all intended users of the application.
+
+2. Open [https://make.preview.powerapps.com/](https://make.preview.powerapps.com/)
+
+3. Go to Apps menu in the left menu bar and you will be able to see the app you have imported.
+
+	[[/Images/ImportingPowerApp.png|ImportingPowerApp]]
+
+4. Click on 3 dots (Options) for your app and click on Share.
+
+5. Enter the group name meant for users in the popup and click on Share. You can also add additional members if needed. This is required to allow members to access Staff Check-ins App. 
+
+   _Note: While Sharing the Staff Check-ins a warning may appear "Sharing the app implicitly shares at least one connection". Click on confirm._
+
+6. Admin also needs to share the SharePoint site to all individuals who will be using the app. To grant access to SharePoint site, please follow below steps:
+
+7. Go to SharePoint site that is created during  step 2 and click on Settings icon at top right corner and click on the "Site permission":
+		
+	[[/Images/SPSitePermission.png|SPSitePermission]]
+
+8. Click on "Advanced Permissions settings".
+
+9. Click on the Grant Members option from the top menu bar and search the user name or type the email address of the user to whom you want to share the site.
+	
+	[[/Images/SPSitePermission2.png|SPSitePermission2]]
+
+	**Note:** Once Admin shares the app and SharePoint site and User/Co-owner access it for the first time it will ask for Allow/Deny SharePoint data source permission. User/Co-owner should click on "Allow" to use the app.
+	
+# Step 6: Export Teams Package
+
+1. Open [https://make.preview.powerapps.com/](https://make.preview.powerapps.com/)
+
+2. Go to Apps menu in the left menu bar and you will be able to see the app you have imported.
+
+3. Click on 3 dots (Options) for your app and click on Add to Teams.
+
+	[[/Images/ImportingPowerApp.png|ImportingPowerApp]]
+
+4. Click on Download App in the popup to download a zip package.
+
+# Step 7: Adding app to teams
+
+1. Go to Teams > Apps (in the left menu) > Upload a Custom App.
+
+2. Select the downloaded zip package from the previous step.
+
+3. Once uploaded the app will show up in the Built for Contoso( or your Organization name).
+
+4. Click on the app and a popup will appear, clicking on add will add the application in your organization.
+
+    ![StaffCheck-insTeams](/Wiki/Images/StaffCheck-insTeams.jpg)
+	[[/Images/StaffCheck-insTeams.png|StaffCheck-insTeams]]
+
+5. Repeat the same process for the second package as well.
+
+

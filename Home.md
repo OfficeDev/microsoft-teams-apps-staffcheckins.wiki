@@ -28,14 +28,12 @@ Here are some of the workflows in action:
 [[/Images/Admin_ReportsScreen.png|Summarized Admin reports screen]]
 
 
- - [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Solution-Overview)
+ - [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Solution-overview)
 
-     - [Data stores](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Data-Stores)
-
-     - [Cost estimate](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Cost-Estimates)
+     - [Data stores](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Data-stores)
 
 - Deploying the app
 
-     - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Deployment-Guide)
+     - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Deployment-guide)
 
      - [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Troubleshooting)
