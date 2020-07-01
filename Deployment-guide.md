@@ -1,5 +1,6 @@
+**Prerequisites**
 
-## Deployment Guide
+To begin, you will need:
 
 -Office 365
 
