@@ -79,7 +79,7 @@ Staff Check-ins has two Power App packages for two Persona's Managers/Admin and 
 
  **Managers/Admin application**
 
-1. Click here https://powerapps.microsoft.com/en-us/ Login/Signup into Power Apps.
+1. Click here https://powerapps.microsoft.com/en-us/Login/Signup into Power Apps.
 
 2. Click on Apps on the left rail and click on the "Import canvas app" visible at top of the page.
 
