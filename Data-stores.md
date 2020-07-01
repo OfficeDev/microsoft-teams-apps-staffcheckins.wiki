@@ -56,7 +56,7 @@ UserCheck-ins list stores the details of all the check-ins of user.
 - StaffCheckinTeamsReports : To fetch Check-in's of a particular Task from SharePoint to Power App.
 
 
-# Office 365 Users
+### Office 365 Users
 
 Office 365 Users connector provides signed-in user information. The attributes which we are using in this app are:
 
@@ -64,14 +64,14 @@ Office 365 Users connector provides signed-in user information. The attributes w
 
 - Name: Display name of signed-in user
 
-# Office 365 groups
+### Office 365 groups
 
 Office 365 groups connector provides a list of all the O365 groups owned by the signed-in user.
 
-# Microsoft Teams
+### Microsoft Teams
 
 Microsoft Teams connector provides selected team information.
 
-#Bing Maps
+### Bing Maps
 
 Bing Maps connector provides user location information.
