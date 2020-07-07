@@ -1,4 +1,4 @@
-Staff Check-ins app uses Office 365 connectors to get manager and user information and uses SharePoint list to store these information along with user details. 
+Staff Check-ins app uses Office 365 connectors to get manager and user information and uses a SharePoint list to store this information along with user details. 
 
 Following are data stores:
 
@@ -27,7 +27,7 @@ Check-inSchedule stores the details of all the check-ins scheduled by the manage
 
 **UserCheck-ins**
 
-UserCheck-ins list stores the details of all the check-ins of user.
+UserCheck-ins list stores the details of all the check-ins of users.
 
 |Name of Column|Type|Comment|
 |---|---|---|
@@ -48,11 +48,11 @@ UserCheck-ins list stores the details of all the check-ins of user.
 
 ### Flows
 
-- Staff Check-ins Schedules Adaptive Card : To send adaptive card in teams for scheduled check-in request.
-- Staff Check-ins Adhoc Schedules Adaptive Card : To send adaptive card in teams for ad-hoc check-in request.
-- CheckinUsersReportExport : To export last 7 or 30 days user check-in  record.
+- Staff Check-ins Schedules Adaptive Card: To send an adaptive card in teams for scheduled check-in request.
+- Staff Check-ins Adhoc Schedules Adaptive Card: To send an adaptive card in teams for ad-hoc check-in request.
+- CheckinUsersReportExport : To export the user check-in record from the last 7 or 30 days.
 - GetMyCheckInSchedules : To fetch Schedules created by Managers/Admin from SharePoint to Power App.
-- StaffCheckinReports : To fetch all Check-in's perfomed by Manager/Admin's Staff from SharePoint to Power App.
+- StaffCheckinReports : To fetch all Check-ins performed by Manager/Admin's Staff from SharePoint to Power App.
 - StaffCheckinTeamsReports : To fetch Check-in's of a particular Task from SharePoint to Power App.
 
 
@@ -60,9 +60,9 @@ UserCheck-ins list stores the details of all the check-ins of user.
 
 Office 365 Users connector provides signed-in user information. The attributes which we are using in this app are:
 
-- Email id: Email id of signed-in user
+- Email id: Email id of the signed-in user
 
-- Name: Display name of signed-in user
+- Name: Display name of the signed-in user
 
 ### Office 365 groups
 
