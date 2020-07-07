@@ -46,17 +46,17 @@ Please ignore this step if you already have a SharePoint site intended to use fo
 
 * You can verify SharePoint lists by clicking on Site contents present on the left rail of site.
 
-# Step 3: Import and setup flows
+# Step 3: Import and setup flow
 
 1. Import Staff Check-ins Schedules Adaptive Card flow. 
 
 2. Under related resources select Microsoft Teams connection and SharePoint connection by clicking on the wrench icon.
 
-3. If Microsoft teams connection is not visible in the right rail, click on create new and add teams connection same as SharePoint connection mentioned in step 2.
+3. If Microsoft teams connection is not visible in the right rail, click on create new and add a Teams connection, same as the SharePoint connection mentioned in step 2.
 
-4. Once imported, click edit and under  Recurrence step & Convert time zone steps, select Destination time zone according to your local timezone.
+4. Once imported, click edit and under  Recurrence step & Convert time-zone steps, select Destination time zone according to your local timezone.
 
-   _Note: Power App automatically displays local time but Power Automate converts  everything into UTC so we have to set it manually to show visitor arrival time in local timezone in adaptive card_
+   _Note: Power App automatically displays local time but Power Automate converts everything into UTC so we have to set it manually to show visitor arrival time in local timezone in adaptive card_
 
 5. In step "Get items", enter SharePoint site address and select 'Check-inSchedule' List and save.
 
@@ -64,11 +64,11 @@ Please ignore this step if you already have a SharePoint site intended to use fo
 
 7. Import Staff Check-ins Adhoc Schedules Adaptive Card flow.
 
-8. Select SharePoint and Microsoft teams connections by clicking on the wrench icon.
+8. Select SharePoint and Microsoft Teams connections by clicking on the wrench icon.
 
 9. Once imported, click edit and enter SharePoint site created in step1 and select 'Check-inSchedule' in List name of step "When an item is created" and 
 
-10. Select your local time as destinaton timezone in Convert time zone step and save.
+10. Select your local time as destination timezone in Convert time zone step and save.
 
 [[/Images/AdhocCheckInrequestFlow.png|Adhoc Check-in request flow]]
 
@@ -121,7 +121,7 @@ Staff Check-ins has two Power App packages for two Persona's Managers/Admin and 
 
 15. Edit the Power App, under Data sources, remove the existing  SharePoint lists by clicking on "...".
 
-16. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site address and click on connect, select 'Check-inSchedule' List and 'UserCheck-ins' List.
+16. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site address and click on connect, select 'Check-inSchedule' List, and 'UserCheck-ins' List.
 
 **Staff application**
 
@@ -131,13 +131,13 @@ Staff Check-ins has two Power App packages for two Persona's Managers/Admin and 
 
 19. Under the respective application name, click on Show Key and copy the key as it will be used in the further steps.
 
-20. Import Staff Check-ins Power App package and under related resources select connections by clicking on wrench icon same as step 2.
+20. Import Staff Check-ins Power App package and under related resources select connections by clicking on wrench icon, similar to step 2.
 
 21. Upon searching for Bing Maps connection and click to add, a pop up will appear asking for an API key, provide the earlier saved API key.
 
-22. Under Data Sources remove and update DataSources same as mentioned in points 5 and 6 above.
+22. Under Data Sources remove and update DataSources, similar to points 5 and 6 above.
 
-23. After publishing the 'Staff Check-ins' app, click on  "..."  > "Details"  and copy the weblink of the app.
+23. After publishing the 'Staff Check-ins' app, click on  "..."  > "Details"  and copy the web link of the app.
 
 [[/Images/UserAppLink.png|UserAppLink]]
 
@@ -164,7 +164,7 @@ Staff Check-ins has two Power App packages for two Persona's Managers/Admin and 
 
    _Note: While Sharing the Staff Check-ins a warning may appear "Sharing the app implicitly shares at least one connection". Click on confirm._
 
-6. Admin also needs to share the SharePoint site to all individuals who will be using the app. To grant access to SharePoint site, please follow below steps:
+6. Admin also needs to share the SharePoint site to all individuals who will be using the app. To grant access to the SharePoint site, please follow the steps below:
 
 7. Go to SharePoint site that is created during  step 2 and click on Settings icon at top right corner and click on the "Site permission":
 		
@@ -190,7 +190,7 @@ Staff Check-ins has two Power App packages for two Persona's Managers/Admin and 
 
 4. Click on Download App in the popup to download a zip package.
 
-# Step 7: Adding app to teams
+# Step 7: Adding the app to teams
 
 1. Go to Teams > Apps (in the left menu) > Upload a Custom App.
 
