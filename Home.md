@@ -21,7 +21,7 @@ Here are some of the workflows in action:
 
 3) End users can quickly navigate to the app to provide the check-in details
 
-[[/Images/Enduser_Check-in.png|Enduser Check-in]]
+[[/Images/Enduser_Checkin.png|Enduser Check-in]]
 
 4) Managers can view summarized check-in status of team members and view details if required
 
