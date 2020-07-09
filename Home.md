@@ -27,6 +27,8 @@ Here are some of the workflows in action:
 
 [[/Images/Admin_ReportsScreen.png|Summarized Admin reports screen]]
 
+#### Known issue:
+The app is currently not supported on mobile devices. We are actively working on fixing the issue and will update the repo as soon as it is available
 
  - [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/wiki/Solution-overview)
 
