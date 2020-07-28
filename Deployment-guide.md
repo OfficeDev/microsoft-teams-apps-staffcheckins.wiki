@@ -129,23 +129,23 @@ Staff Check-ins has two Power App packages for two Persona's Managers/Admin and 
 
 **Staff application**
 
-17. Visit https://www.bingmapsportal.com/ website, signup and under My accounts click on My Keys.
+19. Visit https://www.bingmapsportal.com/ website, signup and under My accounts click on My Keys.
 
-18. Create a new key by entering Application name,  Key Type as basic and Application type as Mobile and click create (application URL is optional).
+20. Create a new key by entering Application name,  Key Type as basic and Application type as Mobile and click create (application URL is optional).
 
-19. Under the respective application name, click on Show Key and copy the key as it will be used in the further steps.
+21. Under the respective application name, click on Show Key and copy the key as it will be used in the further steps.
 
-20. Import Staff Check-ins Power App package and under related resources select connections by clicking on wrench icon, similar to step 2.
+22. Import Staff Check-ins Power App package and under related resources select connections by clicking on wrench icon, similar to step 2.
 
-21. Upon searching for Bing Maps connection and click to add, a pop up will appear asking for an API key, provide the earlier saved API key.
+23. Upon searching for Bing Maps connection and click to add, a pop up will appear asking for an API key, provide the earlier saved API key.
 
-22. Under Data Sources remove and update DataSources, similar to points 5 and 6 above.
+24. Under Data Sources remove and update DataSources, similar to points 5 and 6 above.
 
-23. After publishing the 'Staff Check-ins' app, click on  "..."  > "Details"  and copy the web link of the app.
+25. After publishing the 'Staff Check-ins' app, click on  "..."  > "Details"  and copy the web link of the app.
 
 [[/Images/UserAppLink.png|UserAppLink]]
 
-24. Navigate to  both the flows which you have imported before ( "Staff Check-ins Schedules Adaptive Card" & "Staff Check-ins Adhoc Schedules Adaptive Card") and  in step"Post your own adaptive card as the flow bot in a channel" of both the flow paste the copied web link as shown below;
+26. Navigate to  both the flows which you have imported before ( "Staff Check-ins Schedules Adaptive Card" & "Staff Check-ins Adhoc Schedules Adaptive Card") and  in step"Post your own adaptive card as the flow bot in a channel" of both the flow paste the copied web link as shown below;
  
 [[/Images/UserAppLinkInAdaptiveCard.png|UserAppLinkInAdaptiveCard]]
 
