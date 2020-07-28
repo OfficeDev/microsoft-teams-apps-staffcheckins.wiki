@@ -117,11 +117,15 @@ Staff Check-ins has two Power App packages for two Persona's Managers/Admin and 
 
 [[/Images/ExportFlow.png|ExportFlow]]
 
-15. Click "Import canvas app", select the 'Staff Check-ins'  zip package and select SharePoint and Microsoft Teams connection and import.
+15. The exported data will be in Pacific Standard Time (PST) by default. To customize it, click on step "Create CSV table" and click on expression beside Date and change the DateTime format by replacing "Pacific" from "@convertFromUtc(item()?['Created'],'Pacific Standard Time','MM/dd/yyyy hh:mm:ss tt')" and changing dd/MM or MM/dd format. click "Update" and Save the flow.
 
-15. Edit the Power App, under Data sources, remove the existing  SharePoint lists by clicking on "...".
+[[/Images/StaffCheckinsExport.png|StaffCheck-ins Export App]]
 
-16. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site address and click on connect, select 'Check-inSchedule' List, and 'UserCheck-ins' List.
+16. Click "Import canvas app", select the 'Staff Check-ins'  zip package and select SharePoint and Microsoft Teams connection and import.
+
+17. Edit the Power App, under Data sources, remove the existing  SharePoint lists by clicking on "...".
+
+18. Search and select SharePoint connection under Data sources and on the right side enter the SharePoint site address and click on connect, select 'Check-inSchedule' List, and 'UserCheck-ins' List.
 
 **Staff application**
 
