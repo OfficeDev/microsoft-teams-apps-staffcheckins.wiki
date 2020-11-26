@@ -2,17 +2,17 @@
 
 To begin, you will need:
 
--Office 365
+- Office 365
 
--Sign up for Power Apps
+- Sign up for Power Apps
 
--Sign up Power Automate
+- Sign up Power Automate
 
--A valid SharePoint Online license and permission to create lists and store data
+- A valid SharePoint Online license and permission to create lists and store data
 
--A copy of Staff Check-ins app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/tree/master/Deployment/Power%20App) 
+- A copy of Staff Check-ins app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/tree/master/Deployment/Power%20App) 
 
--Bing Maps API key
+- Bing Maps API key
 
 # Step 1: Create a SharePoint site 
 
