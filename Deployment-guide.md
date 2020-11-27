@@ -12,21 +12,27 @@ To begin, you will need:
 
 - A copy of Staff Check-ins app zip [package](https://github.com/OfficeDev/microsoft-teams-apps-staffcheckins/tree/master/Deployment/Power%20App) 
 
-- Bing Maps API key
+- Bing Maps API key. Please follow the steps [here](https://docs.microsoft.com/en-us/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key) to get your Bing Maps API keys. 
 
-# Step 1: Create a SharePoint site 
+## Step 1: Create SharePoint site
 
-Please ignore this step if you already have a SharePoint site intended to use for the Staff Check-ins application.
+* Sign in to https://www.office.com/, and then select SharePoint on left navigation bar.
 
-* Login to SharePoint (i.e https://tenant-name.sharepoint.com/ ) and click on Create site.
+* After navigating to SharePoint, select **Create site.**
 
-* Select teams site and provide appropriate site name and select privacy settings as Private and click next.
 
-* Add owners for the site and click Finish.
+[[https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Images/BARDeployment1.png|Create SharePoint site]]
 
-* Keep the SharePoint site address handy as it will be needed multiple times in further steps.
+* Select **Team site.**
 
- _Note: You can share SharePoint site to all intended users of Staff Check-ins application once the application is set up completely_
+
+[[https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Images/BARDeployment2.png|Create SharePoint site]]
+
+* Enter name and description for your site.
+* Set Privacy settings to Public so that everyone in the company can get the necessary information.
+
+
+[[https://github.com/OfficeDev/microsoft-teams-apps-buildingaccess/wiki/Images/BARDeployment3.png|Create SharePoint site]]
 
 # Step 2: Create SharePoint lists
 
